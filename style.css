@@ -1,0 +1,73 @@
+body {
+  background-color: #ebebeb;
+  font-family: "Poppins", sans-serif;
+}
+/* here is my hero section  */
+.navbar-nav {
+  gap: 25px;
+}
+.navbar {
+  background-color: #ff6700;
+}
+.navbar-brand {
+  color: #004e98;
+  font-weight: bold;
+  transition: all 0.3s linear;
+}
+.navbar-brand:hover {
+  color: #ebebeb;
+}
+.nav-link {
+  color: #004e98;
+  position: relative;
+}
+.nav-link:hover {
+  color: #ebebeb;
+}
+.nav-link::after {
+  content: "";
+  position: absolute;
+  height: 2px;
+  background-color: #ebebeb;
+  width: 0;
+  bottom: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+.navbar img {
+  width: 100px;
+}
+.btn1 {
+  background: linear-gradient(to right, #004e98, #3a6ea5);
+  color: #ebebeb;
+  padding: 8px;
+  transition: all 0.3s ease;
+  border-radius: 10px;
+  border: #004e98 1px solid;
+}
+.btn1:hover {
+  filter: brightness(75%);
+  transform: translateY(-2px);
+}
+/* here is my hereo section */
+.hero {
+  background:
+    linear-gradient(
+      to right,
+      rgba(43, 123, 198, 0.226),
+      rgba(108, 163, 222, 0.612)
+    ),
+    url("pics/images.jpg") no-repeat center center;
+
+  background-size: cover;
+  color: #ff6700;
+  height: 400px;
+}
+.hero h1 {
+  font-size: 50px;
+}
