@@ -50,8 +50,7 @@ body {
 }
 .btn1:hover {
   background-color: #01386c;
-  box-shadow: 0px 0px 10px #ff6700;
-  color: #ff6700;
+  color: #e99b67;
 }
 .con1-s {
   min-height: 80vh;
